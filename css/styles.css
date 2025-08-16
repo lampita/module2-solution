@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 16px;
+}
+
+.container {
+  width: 100%;
+  overflow: hidden;
+  padding-left: 0.75%;
+  padding-right: 0.75%;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+h1 {
+  text-align: center;
+  font-size: 1.75rem;
+  margin-top: 10%;
+}
+section {
+  border: 1px solid black;
+  background-color: #999999;
+  font-size: 1.25rem;
+  margin-top: 5%;
+}
+
+h4 {
+  outline: black solid 1px;
+  padding: 1% 10%;
+  float: right;
+}
+.beef {
+  background-color: #c14543;
+  color: white;
+}
+.chicken {
+  background-color: #d59898;
+}
+.sushi {
+  background-color: #e5d198;
+}
+
+p {
+  clear: both;
+  padding: 3%;
+}
+
+@media (min-width: 992px) {
+  .option-chicken {
+    float: left;
+    width: 30.33%;
+  }
+  .option-beef {
+    float: left;
+    width: 30.33%;
+  }
+  .option-sushi {
+    float: left;
+    width: 30.33%;
+  }
+  section {
+    margin-left: 1.5%;
+    margin-right: 1.5%;
+  }
+  .container {
+    padding-left: 1.5%;
+    padding-right: 1.5%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .option-chicken {
+    float: left;
+    width: 46.25%;
+  }
+  .option-beef {
+    float: right;
+    width: 46.25%;
+  }
+  .option-sushi {
+    float: left;
+    width: 97%;
+  }
+  section {
+    margin-left: 1.5%;
+    margin-right: 1.5%;
+  }
+  .container {
+    padding-left: 1.5%;
+    padding-right: 1.5%;
+  }
+}
